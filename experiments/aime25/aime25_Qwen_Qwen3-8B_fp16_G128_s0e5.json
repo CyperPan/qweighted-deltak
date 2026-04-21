@@ -1,0 +1,52 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "method": "fp16_G128",
+  "range": [
+    0,
+    5
+  ],
+  "per_problem": {
+    "0": {
+      "gold": 70,
+      "pred": 70,
+      "correct": true,
+      "n_gen_tokens": 4702,
+      "gen_time_s": 92.5,
+      "output_tail": "text{Divisors of } 56 = \\{1, 2, 4, 7, 8, 14, 28, 56\\}\n$$\n\nSince $b > 9$, we require $b + 7 > 16$, so we only consider divisors of 56 that are **greater than 16**:\n\n$$\n\\text{Valid divisors: } 28, 56\n$$\n\nNow, solve for $b$:\n\n- If $b + 7 = 28$, then $b = 21$\n- If $b + 7 = 56$, then $b = 49$\n\nSo the valid bases are $b = 21$ and $b = 49$.\n\n---\n\n### Step 4: Compute the Final Answer\n\nWe are asked to find the **sum** of all such bases:\n\n$$\n21 + 49 = \\boxed{70}\n$$\n\n---\n\n### Final Answer\n\n$$\n\\boxed{70}\n$$"
+    },
+    "1": {
+      "gold": 588,
+      "pred": 588,
+      "correct": true,
+      "n_gen_tokens": 11494,
+      "gen_time_s": 222.2,
+      "output_tail": "c{c_x}{7}, 6 \\right) $\n- $ N = \\left( 40 - \\frac{5c_x}{7}, -30 \\right) $\n- $ B = (28, 0) $\n- $ C = (c_x, 42) $\n- $ E = (20, 0) $\n- $ M = \\left( \\frac{2c_x}{7} - 4, 12 \\right) $\n\nApplying the shoelace formula, we find that the area of the heptagon is:\n\n$$\n\\text{Area}_{AFNBCEM} = \\frac{1}{2} \\cdot |1416 - 240| = \\frac{1}{2} \\cdot 1176 = 588\n$$\n\nThis result is independent of the value of $ c_x $, as the terms involving $ c_x $ cancel out in the calculation.\n\n---\n\n### Final Answer\n\n$$\n\\boxed{588}\n$$"
+    },
+    "2": {
+      "gold": 16,
+      "pred": 16,
+      "correct": true,
+      "n_gen_tokens": 10778,
+      "gen_time_s": 209.4,
+      "output_tail": " $ (5, 3, 1) $:\n\n$$\n\\frac{9!}{5! \\cdot 3! \\cdot 1!} = \\frac{362880}{120 \\cdot 6 \\cdot 1} = \\frac{362880}{720} = 504\n$$\n\n#### Triple $ (4, 3, 2) $:\n\n$$\n\\frac{9!}{4! \\cdot 3! \\cdot 2!} = \\frac{362880}{24 \\cdot 6 \\cdot 2} = \\frac{362880}{288} = 1260\n$$\n\n---\n\n### Step 4: Sum the Results\n\n$$\n252 + 504 + 1260 = 2016\n$$\n\n---\n\n### Step 5: Compute the Final Answer\n\nWe are to find the remainder when this number is divided by 1000:\n\n$$\n2016 \\mod 1000 = \\boxed{16}\n$$\n\n---\n\n### Final Answer\n\n$$\n\\boxed{16}\n$$"
+    },
+    "3": {
+      "gold": 117,
+      "pred": 117,
+      "correct": true,
+      "n_gen_tokens": 7520,
+      "gen_time_s": 146.3,
+      "output_tail": "-\\frac{2}{3}k$\n\nSubstitute into the second equation:\n\n$$\n3k = 4\\left(-\\frac{2}{3}k\\right) = -\\frac{8}{3}k\n\\Rightarrow 3k + \\frac{8}{3}k = 0\n\\Rightarrow \\frac{17}{3}k = 0 \\Rightarrow k = 0\n$$\n\nSo the only overlapping solution is $(x, y) = (0, 0)$, which is counted in both cases.\n\n---\n\n### Step 4: Final Count\n\n- Case 1: 67 solutions\n- Case 2: 51 solutions\n- Overlap: 1 solution (the origin)\n\n$$\n\\text{Total number of solutions} = 67 + 51 - 1 = \\boxed{117}\n$$\n\n---\n\n### Final Answer\n\n$$\n\\boxed{117}\n$$"
+    },
+    "4": {
+      "gold": 279,
+      "pred": 279,
+      "correct": true,
+      "n_gen_tokens": 14276,
+      "gen_time_s": 277.3,
+      "output_tail": "t **each subset contains exactly 2 even digits**, so $k_S = 2$ for all subsets. Therefore, $4 - k_S = 2$, and the number of valid permutations per subset is:\n$$\n4! \\times 2 \\times 3! = 24 \\times 2 \\times 6 = 288\n$$\n\nSince there are 8 such subsets, the total number of valid permutations is:\n$$\nN = 8 \\times 288 = 2304\n$$\n\n---\n\n### Step 3: Final Calculation\n\nWe are asked to find the difference between $N$ and 2025:\n$$\nN - 2025 = 2304 - 2025 = \\boxed{279}\n$$\n\n---\n\n### Final Answer\n\n$$\n\\boxed{279}\n$$"
+    }
+  },
+  "n_correct": 5,
+  "n_total": 5
+}

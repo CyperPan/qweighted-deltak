@@ -1,0 +1,28 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "method": "qw_G128",
+  "range": [
+    0,
+    5
+  ],
+  "per_problem": {
+    "0": {
+      "gold": 70,
+      "pred": 10,
+      "correct": false,
+      "n_gen_tokens": 60000,
+      "gen_time_s": 2457.5,
+      "output_tail": "\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\n"
+    },
+    "1": {
+      "gold": 588,
+      "pred": null,
+      "correct": false,
+      "n_gen_tokens": 60000,
+      "gen_time_s": 2461.3,
+      "output_tail": "\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\nOkay\n\n"
+    }
+  },
+  "n_correct": 0,
+  "n_total": 2
+}

@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen2.5-7B",
+  "benchmark": "GSM8K_Q_weighted",
+  "G": 32,
+  "n_test": 300,
+  "progress": 100,
+  "scale_candidates": [
+    0.5,
+    0.7,
+    0.85,
+    1.0,
+    1.2,
+    1.5
+  ],
+  "fp16_reference": 82.0,
+  "results": {
+    "dk_nu_qw_K2V2_G32": {
+      "accuracy": 79.0,
+      "n_correct": 79,
+      "n_parsed": 100,
+      "n_total": 100,
+      "kv_bpv": 2.4
+    }
+  }
+}

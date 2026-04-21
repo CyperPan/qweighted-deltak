@@ -1,0 +1,53 @@
+Model: Qwen/Qwen3-8B
+Method: fp16, G=128
+Problem range: [0, 5)
+Max new tokens: 60000
+Arch: 36L, 32H->8KV, d=128, group=4
+AIME 2025 loaded: 30 problems
+
+=== Problem 0 (prompt_len=74) ===
+    [problem 0] gen 2000 tokens, elapsed=40s, committed=0
+    [problem 0] gen 4000 tokens, elapsed=79s, committed=0
+  gold=70, pred=70, CORRECT, 4702 tokens, 92s
+  Running: 1/1
+
+=== Problem 1 (prompt_len=184) ===
+    [problem 1] gen 2000 tokens, elapsed=39s, committed=0
+    [problem 1] gen 4000 tokens, elapsed=77s, committed=0
+    [problem 1] gen 6000 tokens, elapsed=116s, committed=0
+    [problem 1] gen 8000 tokens, elapsed=154s, committed=0
+    [problem 1] gen 10000 tokens, elapsed=193s, committed=0
+  gold=588, pred=588, CORRECT, 11494 tokens, 222s
+  Running: 2/2
+
+=== Problem 2 (prompt_len=153) ===
+    [problem 2] gen 2000 tokens, elapsed=39s, committed=0
+    [problem 2] gen 4000 tokens, elapsed=78s, committed=0
+    [problem 2] gen 6000 tokens, elapsed=117s, committed=0
+    [problem 2] gen 8000 tokens, elapsed=156s, committed=0
+    [problem 2] gen 10000 tokens, elapsed=194s, committed=0
+  gold=16, pred=16, CORRECT, 10778 tokens, 209s
+  Running: 3/3
+
+=== Problem 3 (prompt_len=98) ===
+    [problem 3] gen 2000 tokens, elapsed=39s, committed=0
+    [problem 3] gen 4000 tokens, elapsed=77s, committed=0
+    [problem 3] gen 6000 tokens, elapsed=116s, committed=0
+  gold=117, pred=117, CORRECT, 7520 tokens, 146s
+  Running: 4/4
+
+=== Problem 4 (prompt_len=116) ===
+    [problem 4] gen 2000 tokens, elapsed=39s, committed=0
+    [problem 4] gen 4000 tokens, elapsed=78s, committed=0
+    [problem 4] gen 6000 tokens, elapsed=117s, committed=0
+    [problem 4] gen 8000 tokens, elapsed=156s, committed=0
+    [problem 4] gen 10000 tokens, elapsed=194s, committed=0
+    [problem 4] gen 12000 tokens, elapsed=233s, committed=0
+    [problem 4] gen 14000 tokens, elapsed=272s, committed=0
+  gold=279, pred=279, CORRECT, 14276 tokens, 277s
+  Running: 5/5
+
+============================================================
+FINAL: 5/5 = 100.0% (fp16_G128)
+Total: 1245s
+[DONE]

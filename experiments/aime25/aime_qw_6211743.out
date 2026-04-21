@@ -1,0 +1,104 @@
+Model: Qwen/Qwen3-8B
+Method: qw, G=128
+Problem range: [0, 5)
+Max new tokens: 60000
+Arch: 36L, 32H->8KV, d=128, group=4
+[CALIB] Collecting Q Gram from 2 wikitext samples...
+[CALIB] Done.
+AIME 2025 loaded: 30 problems
+
+=== Problem 0 (prompt_len=74) ===
+    [problem 0] gen 2000 tokens, elapsed=78s, committed=1920
+    [problem 0] gen 4000 tokens, elapsed=158s, committed=3968
+    [problem 0] gen 6000 tokens, elapsed=238s, committed=6016
+    [problem 0] gen 8000 tokens, elapsed=315s, committed=7936
+    [problem 0] gen 10000 tokens, elapsed=395s, committed=9984
+    [problem 0] gen 12000 tokens, elapsed=475s, committed=12032
+    [problem 0] gen 14000 tokens, elapsed=553s, committed=13952
+    [problem 0] gen 16000 tokens, elapsed=633s, committed=16000
+    [problem 0] gen 18000 tokens, elapsed=710s, committed=17920
+    [problem 0] gen 20000 tokens, elapsed=790s, committed=19968
+    [problem 0] gen 22000 tokens, elapsed=870s, committed=22016
+    [problem 0] gen 24000 tokens, elapsed=948s, committed=23936
+    [problem 0] gen 26000 tokens, elapsed=1028s, committed=25984
+    [problem 0] gen 28000 tokens, elapsed=1109s, committed=28032
+    [problem 0] gen 30000 tokens, elapsed=1186s, committed=29952
+    [problem 0] gen 32000 tokens, elapsed=1266s, committed=32000
+    [problem 0] gen 34000 tokens, elapsed=1345s, committed=33920
+    [problem 0] gen 36000 tokens, elapsed=1427s, committed=35968
+    [problem 0] gen 38000 tokens, elapsed=1509s, committed=38016
+    [problem 0] gen 40000 tokens, elapsed=1590s, committed=39936
+    [problem 0] gen 42000 tokens, elapsed=1674s, committed=41984
+    [problem 0] gen 44000 tokens, elapsed=1759s, committed=44032
+    [problem 0] gen 46000 tokens, elapsed=1842s, committed=45952
+    [problem 0] gen 48000 tokens, elapsed=1929s, committed=48000
+    [problem 0] gen 50000 tokens, elapsed=2014s, committed=49920
+    [problem 0] gen 52000 tokens, elapsed=2102s, committed=51968
+    [problem 0] gen 54000 tokens, elapsed=2191s, committed=54016
+    [problem 0] gen 56000 tokens, elapsed=2277s, committed=55936
+    [problem 0] gen 58000 tokens, elapsed=2367s, committed=57984
+  gold=70, pred=10, wrong, 60000 tokens, 2457s
+  Running: 0/1
+
+=== Problem 1 (prompt_len=184) ===
+    [problem 1] gen 2000 tokens, elapsed=79s, committed=2048
+    [problem 1] gen 4000 tokens, elapsed=159s, committed=4096
+    [problem 1] gen 6000 tokens, elapsed=237s, committed=6144
+    [problem 1] gen 8000 tokens, elapsed=315s, committed=8064
+    [problem 1] gen 10000 tokens, elapsed=395s, committed=10112
+    [problem 1] gen 12000 tokens, elapsed=473s, committed=12032
+    [problem 1] gen 14000 tokens, elapsed=554s, committed=14080
+    [problem 1] gen 16000 tokens, elapsed=634s, committed=16128
+    [problem 1] gen 18000 tokens, elapsed=712s, committed=18048
+    [problem 1] gen 20000 tokens, elapsed=793s, committed=20096
+    [problem 1] gen 22000 tokens, elapsed=873s, committed=22144
+    [problem 1] gen 24000 tokens, elapsed=951s, committed=24064
+    [problem 1] gen 26000 tokens, elapsed=1032s, committed=26112
+    [problem 1] gen 28000 tokens, elapsed=1109s, committed=28032
+    [problem 1] gen 30000 tokens, elapsed=1190s, committed=30080
+    [problem 1] gen 32000 tokens, elapsed=1270s, committed=32128
+    [problem 1] gen 34000 tokens, elapsed=1348s, committed=34048
+    [problem 1] gen 36000 tokens, elapsed=1430s, committed=36096
+    [problem 1] gen 38000 tokens, elapsed=1513s, committed=38144
+    [problem 1] gen 40000 tokens, elapsed=1594s, committed=40064
+    [problem 1] gen 42000 tokens, elapsed=1679s, committed=42112
+    [problem 1] gen 44000 tokens, elapsed=1761s, committed=44032
+    [problem 1] gen 46000 tokens, elapsed=1847s, committed=46080
+    [problem 1] gen 48000 tokens, elapsed=1933s, committed=48128
+    [problem 1] gen 50000 tokens, elapsed=2018s, committed=50048
+    [problem 1] gen 52000 tokens, elapsed=2106s, committed=52096
+    [problem 1] gen 54000 tokens, elapsed=2196s, committed=54144
+    [problem 1] gen 56000 tokens, elapsed=2282s, committed=56064
+    [problem 1] gen 58000 tokens, elapsed=2373s, committed=58112
+  gold=588, pred=None, wrong, 60000 tokens, 2461s
+  Running: 0/2
+
+=== Problem 2 (prompt_len=153) ===
+    [problem 2] gen 2000 tokens, elapsed=81s, committed=2048
+    [problem 2] gen 4000 tokens, elapsed=161s, committed=4096
+    [problem 2] gen 6000 tokens, elapsed=239s, committed=6016
+    [problem 2] gen 8000 tokens, elapsed=320s, committed=8064
+    [problem 2] gen 10000 tokens, elapsed=400s, committed=10112
+    [problem 2] gen 12000 tokens, elapsed=477s, committed=12032
+    [problem 2] gen 14000 tokens, elapsed=556s, committed=14080
+    [problem 2] gen 16000 tokens, elapsed=633s, committed=16000
+    [problem 2] gen 18000 tokens, elapsed=712s, committed=18048
+    [problem 2] gen 20000 tokens, elapsed=792s, committed=20096
+    [problem 2] gen 22000 tokens, elapsed=868s, committed=22016
+    [problem 2] gen 24000 tokens, elapsed=948s, committed=24064
+    [problem 2] gen 26000 tokens, elapsed=1027s, committed=26112
+    [problem 2] gen 28000 tokens, elapsed=1104s, committed=28032
+    [problem 2] gen 30000 tokens, elapsed=1183s, committed=30080
+    [problem 2] gen 32000 tokens, elapsed=1260s, committed=32000
+    [problem 2] gen 34000 tokens, elapsed=1341s, committed=34048
+    [problem 2] gen 36000 tokens, elapsed=1422s, committed=36096
+    [problem 2] gen 38000 tokens, elapsed=1501s, committed=38016
+    [problem 2] gen 40000 tokens, elapsed=1583s, committed=40064
+    [problem 2] gen 42000 tokens, elapsed=1667s, committed=42112
+    [problem 2] gen 44000 tokens, elapsed=1748s, committed=44032
+    [problem 2] gen 46000 tokens, elapsed=1833s, committed=46080
+    [problem 2] gen 48000 tokens, elapsed=1916s, committed=48000
+    [problem 2] gen 50000 tokens, elapsed=2003s, committed=50048
+    [problem 2] gen 52000 tokens, elapsed=2090s, committed=52096
+    [problem 2] gen 54000 tokens, elapsed=2176s, committed=54016
+    [problem 2] gen 56000 tokens, elapsed=2265s, committed=56064

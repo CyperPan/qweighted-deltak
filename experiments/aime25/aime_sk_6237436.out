@@ -1,0 +1,85 @@
+Model: Qwen/Qwen3-8B
+Method: qw, G=128
+Problem range: [0, 5)
+Max new tokens: 60000
+Skip thinking: True
+Arch: 36L, 32H->8KV, d=128, group=4
+[CALIB] Collecting Q Gram from 2 wikitext samples...
+[CALIB] Done.
+AIME 2025 loaded: 30 problems
+
+=== Problem 0 (prompt_len=74) ===
+    [problem 0] gen 2000 tokens, elapsed=42s, committed=0, thinking=Y
+    [problem 0] gen 4000 tokens, elapsed=83s, committed=0, thinking=Y
+    [problem 0] </think> detected at t=4696, thinking region kept FP16 (cache_len=4770)
+  gold=70, pred=70, CORRECT, 5461 tokens, 129s
+  Running: 1/1
+
+=== Problem 1 (prompt_len=184) ===
+    [problem 1] gen 2000 tokens, elapsed=44s, committed=128, thinking=Y
+    [problem 1] gen 4000 tokens, elapsed=85s, committed=128, thinking=Y
+    [problem 1] gen 6000 tokens, elapsed=126s, committed=128, thinking=Y
+    [problem 1] gen 8000 tokens, elapsed=169s, committed=128, thinking=Y
+    [problem 1] gen 10000 tokens, elapsed=213s, committed=128, thinking=Y
+    [problem 1] gen 12000 tokens, elapsed=259s, committed=128, thinking=Y
+    [problem 1] gen 14000 tokens, elapsed=306s, committed=128, thinking=Y
+    [problem 1] gen 16000 tokens, elapsed=355s, committed=128, thinking=Y
+    [problem 1] gen 18000 tokens, elapsed=405s, committed=128, thinking=Y
+    [problem 1] gen 20000 tokens, elapsed=457s, committed=128, thinking=Y
+    [problem 1] gen 22000 tokens, elapsed=511s, committed=128, thinking=Y
+    [problem 1] gen 24000 tokens, elapsed=566s, committed=128, thinking=Y
+    [problem 1] gen 26000 tokens, elapsed=623s, committed=128, thinking=Y
+    [problem 1] gen 28000 tokens, elapsed=682s, committed=128, thinking=Y
+    [problem 1] gen 30000 tokens, elapsed=742s, committed=128, thinking=Y
+    [problem 1] gen 32000 tokens, elapsed=804s, committed=128, thinking=Y
+    [problem 1] gen 34000 tokens, elapsed=867s, committed=128, thinking=Y
+    [problem 1] gen 36000 tokens, elapsed=932s, committed=128, thinking=Y
+    [problem 1] gen 38000 tokens, elapsed=998s, committed=128, thinking=Y
+    [problem 1] gen 40000 tokens, elapsed=1066s, committed=128, thinking=Y
+    [problem 1] gen 42000 tokens, elapsed=1136s, committed=128, thinking=Y
+    [problem 1] gen 44000 tokens, elapsed=1207s, committed=128, thinking=Y
+    [problem 1] gen 46000 tokens, elapsed=1280s, committed=128, thinking=Y
+    [problem 1] gen 48000 tokens, elapsed=1354s, committed=128, thinking=Y
+    [problem 1] gen 50000 tokens, elapsed=1430s, committed=128, thinking=Y
+    [problem 1] gen 52000 tokens, elapsed=1508s, committed=128, thinking=Y
+    [problem 1] gen 54000 tokens, elapsed=1587s, committed=128, thinking=Y
+    [problem 1] gen 56000 tokens, elapsed=1668s, committed=128, thinking=Y
+    [problem 1] gen 58000 tokens, elapsed=1751s, committed=128, thinking=Y
+  gold=588, pred=288, wrong, 60000 tokens, 1835s
+  Running: 1/2
+
+=== Problem 2 (prompt_len=153) ===
+    [problem 2] gen 2000 tokens, elapsed=41s, committed=0, thinking=Y
+    [problem 2] gen 4000 tokens, elapsed=81s, committed=0, thinking=Y
+    [problem 2] gen 6000 tokens, elapsed=122s, committed=0, thinking=Y
+    [problem 2] gen 8000 tokens, elapsed=165s, committed=0, thinking=Y
+    [problem 2] gen 10000 tokens, elapsed=209s, committed=0, thinking=Y
+    [problem 2] </think> detected at t=10704, thinking region kept FP16 (cache_len=10857)
+  gold=16, pred=16, CORRECT, 11807 tokens, 275s
+  Running: 2/3
+
+=== Problem 3 (prompt_len=98) ===
+    [problem 3] gen 2000 tokens, elapsed=41s, committed=0, thinking=Y
+    [problem 3] gen 4000 tokens, elapsed=81s, committed=0, thinking=Y
+    [problem 3] gen 6000 tokens, elapsed=122s, committed=0, thinking=Y
+    [problem 3] </think> detected at t=7293, thinking region kept FP16 (cache_len=7391)
+    [problem 3] gen 8000 tokens, elapsed=180s, committed=7999, thinking=N
+  gold=117, pred=117, CORRECT, 8447 tokens, 202s
+  Running: 3/4
+
+=== Problem 4 (prompt_len=116) ===
+    [problem 4] gen 2000 tokens, elapsed=41s, committed=0, thinking=Y
+    [problem 4] gen 4000 tokens, elapsed=81s, committed=0, thinking=Y
+    [problem 4] gen 6000 tokens, elapsed=122s, committed=0, thinking=Y
+    [problem 4] gen 8000 tokens, elapsed=165s, committed=0, thinking=Y
+    [problem 4] gen 10000 tokens, elapsed=209s, committed=0, thinking=Y
+    [problem 4] gen 12000 tokens, elapsed=255s, committed=0, thinking=Y
+    [problem 4] gen 14000 tokens, elapsed=302s, committed=0, thinking=Y
+    [problem 4] </think> detected at t=14604, thinking region kept FP16 (cache_len=14720)
+  gold=279, pred=279, CORRECT, 15623 tokens, 363s
+  Running: 4/5
+
+============================================================
+FINAL: 4/5 = 80.0% (qw_G128_skipth)
+Total: 2843s
+[DONE]
